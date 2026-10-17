@@ -6,7 +6,7 @@ I am a fifth-semester Computer Systems Engineering student interested in backend
 
 [GitHub](https://github.com/SebastianV75) · [Email](mailto:sebasvalop0220@gmail.com)
 
-## Projects
+### Projects
 
 ### Unraw
 
@@ -36,22 +36,20 @@ At a September hackathon, I focused on the backend of a meeting assistant: datab
 
 I had a limited role in this therapeutic-practice management project. I contributed to analysis, the initial construction, and defining app requirements.
 
-## Education
+### Education
 
 - 2024 – now · Instituto Tecnológico de Chihuahua II · Computer Systems Engineering · Fifth semester · 95/100 GPA · Expected graduation: 2028
 
-## Experience
+### Experience
 
 - May – August 2024 · Casa Myers · Sales and customer service; transferable communication and customer-service skills
 - May – August 2023 · Coco Pops · Production and distribution support; transferable teamwork and operational skills
 
-## Skills
+### Skills
 
 I have worked across backend development, frontend development, database design and implementation, API and service integrations, requirements analysis, and AI-connected features. I speak Spanish and have advanced English reading, writing, and listening skills, with intermediate spoken English.
 
 ## Español
-
-# Sebastián Valenzuela López
 
 Soy estudiante de quinto semestre de Ingeniería en Sistemas Computacionales y me interesan el desarrollo backend y las integraciones prácticas de IA. Desarrollo software desde el análisis de requisitos y el diseño de datos hasta la implementación y mejora.
 
