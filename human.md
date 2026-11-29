@@ -8,6 +8,14 @@ Fifth-semester Computer Systems Engineering student focused on backend developme
 
 ### Selected projects
 
+#### Verbatim
+
+Fills legal and compliance Word forms from PDF case files, with every data point traced to its source document, page, and verbatim quote, verified by code. Built at the Super Intelligence Hackathon, November 2026.
+
+- November 2026 · Super Intelligence Hackathon · Citation-verification engine checked by code against the cited PDF page · Deterministic cross-source alerts · Human review · Editable Word export · Next.js 16, TypeScript, Tailwind, Clerk · Measured 32/32, 27/32 and 36/36 citations verified on real extraction runs
+
+[GitHub](https://github.com/SebastianV75/verbatim) · [Live demo](https://verbatim-app-ten.vercel.app)
+
 #### Unraw
 
 A tool for organizing quick notes into tasks, ideas, and knowledge notes.
@@ -69,6 +77,14 @@ Estudio Ingeniería en Sistemas Computacionales y me enfoco en el desarrollo bac
 [GitHub](https://github.com/SebastianV75) · [Correo](mailto:sebasvalop0220@gmail.com)
 
 ### Proyectos seleccionados
+
+#### Verbatim
+
+Llena formatos Word legales y de cumplimiento a partir de expedientes en PDF; cada dato lleva su fuente: documento, página y cita textual, verificada por código. Desarrollado en el hackathon Super Intelligence, noviembre de 2026.
+
+- Noviembre de 2026 · Hackathon Super Intelligence · Motor de verificación de citas comprobado por código contra la página citada del PDF · Alertas deterministas entre fuentes · Revisión humana · Exportación a Word editable · Next.js 16, TypeScript, Tailwind, Clerk · 32/32, 27/32 y 36/36 citas verificadas en corridas de extracción reales
+
+[GitHub](https://github.com/SebastianV75/verbatim) · [Demo en vivo](https://verbatim-app-ten.vercel.app)
 
 #### Unraw
 
