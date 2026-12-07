@@ -23,9 +23,9 @@ Fills legal and compliance Word forms from PDF case files, with every data point
 
 Internal operations platform for a real client: quotations, technical visits, downloadable documents and worker management, with a mobile workflow for field technicians.
 
-- In progress · Owned the downloadable-documents module: server-side PDF generation (CFE reports, contracts, single-line diagrams) · Database design in PostgreSQL/Supabase · Admin and technician roles, invitations and access policies · 115 automated tests · Next.js, TypeScript, Tailwind, Supabase, Google Maps API
+- Live at gestion.ecotienda.mx · Owned the downloadable-documents module: server-side PDF generation (CFE reports, contracts, single-line diagrams) · Database design in PostgreSQL/Supabase · Admin and technician roles, invitations and access policies · 115 automated tests · Next.js, TypeScript, Tailwind, Supabase, Google Maps API
 
-[GitHub](https://github.com/SebastianV75/EcoTienda)
+[Live project](https://gestion.ecotienda.mx) · [GitHub](https://github.com/SebastianV75/EcoTienda)
 
 #### hushnote
 
@@ -100,9 +100,9 @@ Llena formatos Word legales y de cumplimiento a partir de expedientes en PDF; ca
 
 Plataforma de operaciones internas para un cliente real: cotizaciones, visitas técnicas, documentos descargables y gestión de trabajadores, con flujo móvil para técnicos en campo.
 
-- En desarrollo · Responsable del módulo de documentos descargables: generación de PDF en servidor (reportes CFE, contratos, diagramas unifilares) · Diseño de base de datos en PostgreSQL/Supabase · Roles de administrador y técnico, invitaciones y políticas de acceso · 115 pruebas automatizadas · Next.js, TypeScript, Tailwind, Supabase y Google Maps API
+- En vivo en gestion.ecotienda.mx · Responsable del módulo de documentos descargables: generación de PDF en servidor (reportes CFE, contratos, diagramas unifilares) · Diseño de base de datos en PostgreSQL/Supabase · Roles de administrador y técnico, invitaciones y políticas de acceso · 115 pruebas automatizadas · Next.js, TypeScript, Tailwind, Supabase y Google Maps API
 
-[GitHub](https://github.com/SebastianV75/EcoTienda)
+[Live project](https://gestion.ecotienda.mx) · [GitHub](https://github.com/SebastianV75/EcoTienda)
 
 #### hushnote
 
