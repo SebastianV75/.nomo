@@ -46,14 +46,6 @@ A tool for organizing quick notes into tasks, ideas and knowledge notes. The AI 
 
 [GitHub](https://github.com/SebastianV75/unraw) · [Live demo](https://unraw-web.vercel.app)
 
-#### Compuerta
-
-Desktop circuit simulator for digital and analog circuits, with an Arduino UNO (ATmega328P) emulator, virtual instruments and transient/AC/DC analysis. Projects save as `.circuito` files.
-
-- Tauri v2 · Rust · avr8js · Plain HTML/CSS/JS frontend with no framework or bundler · Automated Windows build
-
-[GitHub](https://github.com/SebastianV75/simulador-circuitos)
-
 ### Awards
 
 - September 2026 · **4th place, Innovathon** · Meet2Do, a meeting assistant with Slack and Trello integrations and automations
@@ -122,14 +114,6 @@ Herramienta para organizar notas rápidas en tareas, ideas y notas de conocimien
 - Agosto de 2026 · Taller de desarrollo de IA de Living Lab · Desarrollo individual en menos de un mes; responsable del diseño, frontend, backend, análisis y funcionalidades · Next.js, Supabase, Docker, CI con pruebas automatizadas
 
 [GitHub](https://github.com/SebastianV75/unraw) · [Demo en vivo](https://unraw-web.vercel.app)
-
-#### Compuerta
-
-Simulador de circuitos digitales y analógicos de escritorio, con emulación del Arduino UNO (ATmega328P), instrumentos virtuales y análisis transitorio/AC/DC. Los proyectos se guardan como archivos `.circuito`.
-
-- Tauri v2 · Rust · avr8js · Frontend en HTML/CSS/JS sin framework ni bundler · Build automatizado para Windows
-
-[GitHub](https://github.com/SebastianV75/simulador-circuitos)
 
 ### Logros
 
